@@ -63,5 +63,3 @@ Formado em Análise e Desenvolvimento de Sistemas pela PUCRS. Passei um ano como
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-
-<sub>Uso IA (Claude Code) no dia a dia, com revisão, testes e CI em tudo o que entra no código.</sub>
